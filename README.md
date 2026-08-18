@@ -1,3 +1,5 @@
+
+
 # Ollama with streamlit demo
 
 
@@ -12,6 +14,7 @@
 * streamlit==1.31.0
 * ollama==0.1.6 (python package)
 * [ollama server](https://github.com/ollama/ollama)
+* at least one Ollama model installed
 
 # Run
 
